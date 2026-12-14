@@ -1,4 +1,4 @@
-# Opera AI · Rules Console
+# Provider · Rules Console
 
 ![MongoDB Atlas](https://img.shields.io/badge/MongoDB-Atlas-00684A?style=flat-square)
 ![Vector Search](https://img.shields.io/badge/Atlas-Vector_Search-00A35C?style=flat-square)
