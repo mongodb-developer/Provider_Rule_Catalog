@@ -1,0 +1,5 @@
+streamlit>=1.46,<2
+pymongo>=4.10,<5
+requests>=2.32,<3
+# Used only by the optional change summary, which calls the OpenAI 0.10 transport.
+openai==0.10.0

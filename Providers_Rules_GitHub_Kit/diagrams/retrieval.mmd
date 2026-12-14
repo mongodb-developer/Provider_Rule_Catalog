@@ -1,0 +1,14 @@
+flowchart LR
+    Query["Plain-language question"] --> Search["Atlas Vector Search"]
+    Rules[("Versioned rules")] -->|"description"| Search
+    Search --> Candidates["Ranked candidates"]
+    Candidates -->|"on request"| Voyage["Voyage reranker"]
+    Rules -->|"Full rule text for those candidates"| Voyage
+    classDef input fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
+    classDef atlas fill:#d1fae5,stroke:#059669,color:#064e3b
+    classDef result fill:#fef3c7,stroke:#d97706,color:#78350f
+    classDef voyage fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
+    class Query input
+    class Rules,Search atlas
+    class Candidates result
+    class Voyage voyage

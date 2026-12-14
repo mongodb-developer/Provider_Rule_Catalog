@@ -1,0 +1,14 @@
+flowchart TD
+    Collection[("provider_rules collection")] --> Document["One BSON document per rule version"]
+    Document --> Metadata["Identity and provenance"]
+    Document --> Paragraphs["Ordered paragraphs"]
+    Document --> DSL["Embedded DSL clauses"]
+    DSL -.->|"Clause points to paragraph position"| Paragraphs
+    classDef atlas fill:#d1fae5,stroke:#059669,color:#064e3b
+    classDef metadata fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
+    classDef copy fill:#fef3c7,stroke:#d97706,color:#78350f
+    classDef dsl fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
+    class Collection,Document atlas
+    class Metadata metadata
+    class Paragraphs copy
+    class DSL dsl

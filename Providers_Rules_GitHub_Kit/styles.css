@@ -1,0 +1,55 @@
+<style>
+:root { color-scheme: dark; }
+.stApp {
+  background: radial-gradient(ellipse at 50% -20%, #173924 0%, transparent 50%), #090d0b;
+}
+[data-testid="stHeader"] { background: transparent; }
+[data-testid="stSidebar"] { background: #101713; border-right: 1px solid #26392c; }
+[data-testid="stAppViewContainer"] .block-container { max-width: 1230px; padding-top: 3.25rem; }
+.opera-hero h1,
+[data-testid="stHeadingWithActionElements"] h2,
+[data-testid="stHeadingWithActionElements"] h3 { color: #a2ff8f; letter-spacing: -.045em; }
+.opera-hero h1,
+[data-testid="stHeadingWithActionElements"] h3 { font-size: 1.75rem; }
+[data-testid="stCaptionContainer"] p, small { color: #afc4b5; }
+[data-testid="stMetricValue"] { color: #9eff86; }
+[data-testid="stMetric"] {
+  border: 1px solid #2b3e32; border-radius: 10px; padding: .75rem 1rem; background: #111914;
+}
+[data-testid="stVerticalBlockBorderWrapper"] > div { border-color: #2b3e32; }
+[data-testid="stBaseButton-primary"] {
+  background: #9eff86; border-color: #9eff86; color: #102210;
+}
+[data-testid="stBaseButton-primary"] p { font-weight: 700; }
+[data-testid="stBaseButton-primary"]:hover { background: #c0ffb1; color: #102210; }
+.opera-hero {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #365541;
+  border-radius: 16px;
+  padding: clamp(1.35rem, 4vw, 3rem);
+  margin-bottom: .75rem;
+  background:
+    linear-gradient(90deg, #101b14 15%, #101b14dc 60%, #111b14a0),
+    repeating-linear-gradient(0deg, #284334 0 1px, transparent 1px 28px),
+    repeating-linear-gradient(90deg, #284334 0 1px, transparent 1px 28px),
+    #122017;
+}
+.opera-hero h1 {
+  padding: .5rem 0;
+  margin: 0;
+  line-height: 1.2;
+  font-weight: 600;
+}
+.opera-hero p { margin: .55rem 0 0; color: #d0e1d3; max-width: 58ch; }
+.opera-signal { color: #a2ff8f; font-weight: 700; font-size: .8rem; letter-spacing: .15em; }
+.opera-signal::before {
+  content: ""; display: inline-block; width: .48rem; height: .48rem; margin-right: .65rem;
+  border-radius: 50%; background: #a2ff8f; box-shadow: 0 0 11px #a2ff8f85;
+}
+.rank-list { padding-left: 1.6rem; }
+.rank-list li { padding: .8rem 0; border-bottom: 1px solid #24362c; }
+.rank-list li::marker { color: #a2ff8f; font-weight: bold; }
+.rank-list strong { color: #eff8f0; }
+.rank-meta { display: block; margin-top: .22rem; color: #a8c7ad; font-size: .79rem; }
+</style>

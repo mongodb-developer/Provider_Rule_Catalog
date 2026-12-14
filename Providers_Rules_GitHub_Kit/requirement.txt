@@ -1,0 +1,2 @@
+# Supports the install command in the original standalone README.
+-r requirements.txt
